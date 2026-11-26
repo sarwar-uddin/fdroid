@@ -1,0 +1,372 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "Sarwar's Workshop"
+    },
+    "description": {
+      "en-US": "Free, open-source Android apps by Sarwar Uddin, built in Bangladesh: Weatherglass (weather instrument), Aviary (birds of Bangladesh) and Telegraph (learn Morse code). All GPL-3.0, no trackers, no Play Services."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "9f9187c3358ee9a99fa24a25dc0a4456833cd9b5c0d5b1450298955290ebe429",
+        "size": 55861
+      }
+    },
+    "address": "https://sarwaruddin.com/fdroid/repo",
+    "timestamp": 1795668978000,
+    "categories": {
+      "Connectivity": {
+        "name": {
+          "en-US": "Connectivity"
+        }
+      },
+      "Reading": {
+        "name": {
+          "en-US": "Reading"
+        }
+      },
+      "Science & Education": {
+        "name": {
+          "en-US": "Science & Education"
+        }
+      }
+    }
+  },
+  "packages": {
+    "com.github.sarwaruddin.aviary": {
+      "metadata": {
+        "added": 1795668885000,
+        "categories": [
+          "Science & Education",
+          "Reading"
+        ],
+        "changelog": "https://github.com/sarwar-uddin/aviary/releases",
+        "issueTracker": "https://github.com/sarwar-uddin/aviary/issues",
+        "lastUpdated": 1795668885000,
+        "license": "GPL-3.0-only",
+        "sourceCode": "https://github.com/sarwar-uddin/aviary",
+        "webSite": "https://github.com/sarwar-uddin/aviary",
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/com.github.sarwaruddin.aviary/en-US/phoneScreenshots/1-birds.png",
+                "sha256": "0533c500ace17ae7065f7ba337196ef71449d9cd9f921078b6bfc47d666e2f03",
+                "size": 186734
+              },
+              {
+                "name": "/com.github.sarwaruddin.aviary/en-US/phoneScreenshots/2-bird.png",
+                "sha256": "f6b27ffcfb33617a60cd0c75701d2dc0f772b86147f8b04f7701478a1a893f48",
+                "size": 239553
+              },
+              {
+                "name": "/com.github.sarwaruddin.aviary/en-US/phoneScreenshots/3-calls.png",
+                "sha256": "393fb7ac2038469e025be891120b77b878174e26f19d5b0e2957f0f52c855c28",
+                "size": 132876
+              },
+              {
+                "name": "/com.github.sarwaruddin.aviary/en-US/phoneScreenshots/4-month.png",
+                "sha256": "cbe73f8d6ed3f0adc976e91c44c340e5619c05f5786269d81b3d79dec9b38374",
+                "size": 201855
+              },
+              {
+                "name": "/com.github.sarwaruddin.aviary/en-US/phoneScreenshots/5-log.png",
+                "sha256": "1207352b8646b3d0d10c7150792201d3ab6b87dae9257af7ecce7b727fa76ebe",
+                "size": 66878
+              }
+            ]
+          }
+        },
+        "authorName": "Sarwar Uddin",
+        "name": {
+          "en-US": "Aviary"
+        },
+        "summary": {
+          "en-US": "Field guide to all 828 birds of Bangladesh, with calls and a sightings log"
+        },
+        "description": {
+          "en-US": "A field guide covering all 828 bird species recorded in Bangladesh (বাংলাদেশের পাখি).\nEvery species has photos, English, Bangla and scientific names, field notes, and\ncalls and songs. It is built to work out in the haor with no signal.\n\n* <b>All 828 species</b>, grouped by family. Search English, বাংলা or Latin names; filter by season, threat status or family. A new Bird of the day every day.\n* <b>Bird pages</b>: photo plates with credits, status in Bangladesh, IUCN Red List, field notes, the Wikipedia article in English or বাংলা.\n* <b>Calls & songs</b>: up to three xeno-canto recordings per species, with a sonogram.\n* <b>This month</b>: which residents and winter or summer visitors to look for.\n* <b>My log</b>: life list and sightings journal with optional GPS. It stays on your phone.\n* <b>Offline first</b>: the whole guide and one photo per species ship inside the app; full-size photos and calls are cached once loaded.\n\nPhotos come from Wikimedia Commons and recordings from xeno-canto, each with its own credit and licence."
+        },
+        "icon": {
+          "en-US": {
+            "name": "/com.github.sarwaruddin.aviary/en-US/icon_0uHif7FXhjUFR4riGdTKodW38e95Wf0yWTuYEMabNUo=.png",
+            "sha256": "d2e1e27fb157863505478ae219d4caa1d5b7f1ef7959fd32593b9810c69b354a",
+            "size": 16259
+          }
+        },
+        "preferredSigner": "105e09354433bf9c42d4c5a9fd2589d823eb0667faef6572a6672c3535259fb9"
+      },
+      "versions": {
+        "d902c30694076e4c7ec64051878ef7f48d357d9198e636c973df197b8457a459": {
+          "added": 1795668885000,
+          "file": {
+            "name": "/Aviary-0.1.0.apk",
+            "sha256": "d902c30694076e4c7ec64051878ef7f48d357d9198e636c973df197b8457a459",
+            "size": 29181926
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.1.0",
+            "versionCode": 1,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 37
+            },
+            "signer": {
+              "sha256": [
+                "105e09354433bf9c42d4c5a9fd2589d823eb0667faef6572a6672c3535259fb9"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "com.github.sarwaruddin.aviary.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeAssets": {
+              "en-US": "Many bundled and downloaded bird photos and xeno-canto recordings are licensed CC BY-NC or CC BY-NC-ND."
+            }
+          }
+        }
+      }
+    },
+    "com.github.sarwaruddin.telegraph": {
+      "metadata": {
+        "added": 1795668886000,
+        "categories": [
+          "Science & Education",
+          "Connectivity"
+        ],
+        "changelog": "https://github.com/sarwar-uddin/telegraph/releases",
+        "issueTracker": "https://github.com/sarwar-uddin/telegraph/issues",
+        "lastUpdated": 1795668886000,
+        "license": "GPL-3.0-only",
+        "sourceCode": "https://github.com/sarwar-uddin/telegraph",
+        "webSite": "https://github.com/sarwar-uddin/telegraph",
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/com.github.sarwaruddin.telegraph/en-US/phoneScreenshots/1-learn.png",
+                "sha256": "74b66d36f30e10b5902f341ea13138b13e7a4db0c0c7f3cafb2690c5531a13c3",
+                "size": 59720
+              },
+              {
+                "name": "/com.github.sarwaruddin.telegraph/en-US/phoneScreenshots/2-signal.png",
+                "sha256": "07cb220d14cd29f188c6bb872cd41782a94c2b380d7e4d98c04bd57ddaea6f9d",
+                "size": 81130
+              },
+              {
+                "name": "/com.github.sarwaruddin.telegraph/en-US/phoneScreenshots/3-key.png",
+                "sha256": "e76f630df3ce983e79a1fe91ddf52833ca683dd5522c68dbc074d441b90b4ef8",
+                "size": 54070
+              },
+              {
+                "name": "/com.github.sarwaruddin.telegraph/en-US/phoneScreenshots/4-chart.png",
+                "sha256": "cc95a42119856525a0b1c5ab80a88ba624ef6de88b0534b00d0a653a2bc28b6e",
+                "size": 51524
+              }
+            ]
+          }
+        },
+        "authorName": "Sarwar Uddin",
+        "name": {
+          "en-US": "Telegraph"
+        },
+        "summary": {
+          "en-US": "Learn Morse code, then send it by sound, flashlight or vibration"
+        },
+        "description": {
+          "en-US": "Learn and send Morse code in an app styled like a telegraph office at night:\nmahogany, brass, paper ticker tape and an amber signal lamp.\n\n* <b>Learn with the Koch method</b>, the way radio operators train: full-speed characters with Farnsworth spacing, starting with K and M. Copy at 90% and the next one unlocks. 40 lessons.\n* <b>Signal</b>: send a message as sound, with your flashlight as a signal lamp, or as vibration. Repeat turns it into a beacon; a full-screen lamp works even without a torch.\n* <b>Straight key</b>: tap a brass key and watch your sending decoded live. The decoder adapts to your speed.\n* <b>Chart</b>: every letter, figure, punctuation mark and prosign. Tap to hear it.\n\nCorrect PARIS timing everywhere. No internet, no trackers, no Play Services. The only permission is vibration."
+        },
+        "icon": {
+          "en-US": {
+            "name": "/com.github.sarwaruddin.telegraph/en-US/icon_91eRRkhMqOL5clqAbhjUv8cImPXTqWy8ArobzuOCHvI=.png",
+            "sha256": "f7579146484ca8e2f9725a806e18d4bfc70898f5d3a96cbc02ba1bcee3821ef2",
+            "size": 9402
+          }
+        },
+        "preferredSigner": "d27818652955365aa7c0f950e44e5a9652c9ac9bd86a190b0ab08b2075764b41"
+      },
+      "versions": {
+        "ce05feba91b9637d731f87938c3e46b27ab3c0c9e60bea7bc5c8e387a516a7d4": {
+          "added": 1795668886000,
+          "file": {
+            "name": "/Telegraph-0.1.0.apk",
+            "sha256": "ce05feba91b9637d731f87938c3e46b27ab3c0c9e60bea7bc5c8e387a516a7d4",
+            "size": 1335453
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.1.0",
+            "versionCode": 1,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 37
+            },
+            "signer": {
+              "sha256": [
+                "d27818652955365aa7c0f950e44e5a9652c9ac9bd86a190b0ab08b2075764b41"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "com.github.sarwaruddin.telegraph.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.github.sarwaruddin.weatherglass": {
+      "metadata": {
+        "added": 1795668886000,
+        "categories": [
+          "Science & Education",
+          "Connectivity"
+        ],
+        "changelog": "https://github.com/sarwar-uddin/weatherglass/releases",
+        "issueTracker": "https://github.com/sarwar-uddin/weatherglass/issues",
+        "lastUpdated": 1795668886000,
+        "license": "GPL-3.0-only",
+        "sourceCode": "https://github.com/sarwar-uddin/weatherglass",
+        "webSite": "https://github.com/sarwar-uddin/weatherglass",
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/com.github.sarwaruddin.weatherglass/en-US/phoneScreenshots/1-now.png",
+                "sha256": "2d4a89c73d36935ada95cee99e1b225fca85bd935d3d50e78b1d0a42dd6260d4",
+                "size": 192947
+              },
+              {
+                "name": "/com.github.sarwaruddin.weatherglass/en-US/phoneScreenshots/2-week.png",
+                "sha256": "666f3acfbc8bc1ae72b5771d8e545ad7cc9d6c46d6b7790892c4bef6344079f6",
+                "size": 145448
+              },
+              {
+                "name": "/com.github.sarwaruddin.weatherglass/en-US/phoneScreenshots/3-air.png",
+                "sha256": "825d3937a0d849d62374a436745486a63e34c734f79d4ef146e574888edb27be",
+                "size": 170066
+              },
+              {
+                "name": "/com.github.sarwaruddin.weatherglass/en-US/phoneScreenshots/4-sky.png",
+                "sha256": "22a6e0d0462af13c19030240a4fcd9e26909851e78273e02b9064970e84d7a52",
+                "size": 134420
+              },
+              {
+                "name": "/com.github.sarwaruddin.weatherglass/en-US/phoneScreenshots/5-past.png",
+                "sha256": "cc870bcf9cae4da6437bd33d7d5a1196065bd736eedd83525de2ff81327401ed",
+                "size": 153946
+              },
+              {
+                "name": "/com.github.sarwaruddin.weatherglass/en-US/phoneScreenshots/6-widget.png",
+                "sha256": "7e6dc3a253ea711afab0a3e1eb3106990a23aca8245a0e0be59a508af17efb21",
+                "size": 106471
+              },
+              {
+                "name": "/com.github.sarwaruddin.weatherglass/en-US/phoneScreenshots/7-share.png",
+                "sha256": "42b20a50150ba9a745930e089970f9c6fbe0c444c7e65c9b7009c409cf828fb9",
+                "size": 291547
+              }
+            ]
+          }
+        },
+        "authorName": "Sarwar Uddin",
+        "name": {
+          "en-US": "Weatherglass"
+        },
+        "summary": {
+          "en-US": "Read the air: model consensus, heat stress, air quality, 86 years of history"
+        },
+        "description": {
+          "en-US": "Weatherglass is a weather instrument for Android. It shows what the forecast\nmodels say, how much they agree, what is in the air you breathe, and how today\ncompares with every year since 1940, on a black glass dial built to be read at\na glance.\n\nIt is made first for Bangladesh and South Asia, where heat, humidity, monsoon\nrain and polluted air matter more than a sun icon. It works anywhere in the world.\n\n* <b>Model consensus</b>: ECMWF, GFS, ICON, GEM and JMA side by side, with spread and wet/dry agreement.\n* <b>Heat-work planner</b>: wet-bulb temperature, heat index and the safest hours for hard outdoor work.\n* <b>86 years of context</b>: today's high against every year since 1940 (ERA5), records, normals and trend.\n* <b>The air, measured honestly</b>: US AQI plus PM2.5, PM10, NO₂, O₃, SO₂, CO and dust against WHO and Bangladesh limits.\n* <b>Live sky</b>: real day/night sky and moon phase for the place.\n* Home-screen widgets and shareable reading cards.\n* Tuned for budget phones.\n\nWeather data comes from Open-Meteo. No account, no trackers, no Play Services."
+        },
+        "icon": {
+          "en-US": {
+            "name": "/com.github.sarwaruddin.weatherglass/en-US/icon_kBcjI2sOBYWU3lcNQsSoTF7Cz3jMZ3W_d5MBhAn0EHU=.png",
+            "sha256": "901723236b0e058594de570d42c4a84c5ec2cf78cc6775bf7793018409f41075",
+            "size": 102633
+          }
+        },
+        "preferredSigner": "6858dcb5b7f3f381505e3a6f19ea5f407405e6ed196558644f7b44a4247ddea8"
+      },
+      "versions": {
+        "9ca85e5acb28ee08bde60efb779cb97b6cdeb2bcc2d63ca7ebe04d4d55293453": {
+          "added": 1795668886000,
+          "file": {
+            "name": "/Weatherglass-0.2.0.apk",
+            "sha256": "9ca85e5acb28ee08bde60efb779cb97b6cdeb2bcc2d63ca7ebe04d4d55293453",
+            "size": 2641766
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.2.0",
+            "versionCode": 2,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 37
+            },
+            "signer": {
+              "sha256": [
+                "6858dcb5b7f3f381505e3a6f19ea5f407405e6ed196558644f7b44a4247ddea8"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "com.github.sarwaruddin.weatherglass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

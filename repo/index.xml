@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fdroid>
+	<repo icon="icon.png" name="Sarwar's Workshop" pubkey="308204f9308202e1a00302010202086c39e653f5982b89300d06092a864886f70d01010b0500302a3110300e060355040b1307462d44726f6964311630140603550403130d7361727761722d6664726f69643020170d3236313132363034353331335a180f32303534303431333034353331335a302a3110300e060355040b1307462d44726f6964311630140603550403130d7361727761722d6664726f696430820222300d06092a864886f70d01010105000382020f003082020a0282020100e89335e273bf1bb895e34c40f281ab55e55ffcde751a601452771c2a29c21ec0611f1bb2d04588049bab05c69ef818bb3d6f5c099fa531fa8c504135344061fe72d05dd13cc88082dc67ffb069809e14ece8f3235e0fbd92e2e56c5ab97bf941482150422aba4bc25a8dbe6b1daa3f55dd46f099bbb6456b54562b8cce3f9707084a2b865a31f2620ac63a189b69b426836af7d0b55f86e4eccbe6317cab5393e3f6c153941d501ff697eb2aca819120388c4da64437deac430a24e8546e6ca6a71cb1f76ce584ee237e9079c135f51044a9b6111e30f2e677620a04b093fbb12b13666756e0bfc099a4034ef435139a5e9158080e693c09263a6ba4408f0217d0834af58e2720e8ada6dc9e9c814a4127757db43a8a2c77b5d6e8021edbeb81a964a0174a6ba40de37a178ee69d4bbcc89a408c0ceb48cd6fa343bbaf64eb863a4a74a53f73db2f66baf0eb790c7ae6642f9b78656aeb7ddef164b1776dbd4d40ed0244974b8855cb36a9ae75ec4370071b1a1d9f3be2c99e3787cec4628a197a98b322b0e700cce4873b101b1e27a7c6756948502f9ba155a3d5e19a71e273fac1f857e08eb91ee1a4bdec8a0678286c8408b16c15cb0489ea8fa2db9e7113fb3f6a9bcf0cd05b277c2dec782e9ce306b06fcd8457edfe1b088eecb0e57f3b8bce4b6d7041a10d4297f6b066c5ff98871dc3b41a861240cb58bd09cff8e3670203010001a321301f301d0603551d0e04160414870ae6e10f9b6c836411727c587345a748880c41300d06092a864886f70d01010b05000382020100c7948f015c0650c08acf58fe5fbb58b0720396fc0458f8f3e6d30b659b1987f7351351229cca6fabc25d4dd2bfd6193d40344637b6dbfa8e7f6fbba825cd77fdf3a4c100413411d8eb3a997fdd0726b8fbcaef172f21029b66fbe739c7630b14a747063711a8a06606148d791917b4a20e4a0a0ac6fedb2b0ba5a69f104128f6e6f2bbe72fdaf8f13290f30d3217979f970422d85f77e4c0650344a8a82d719ce41a5d548f174fd4eef75a259e299448c3b8490bce591456b054a42ebd9c16cc5293f7f721708fcb63abaeaed28e15f3760e49355880ca6424b85da861c24c56e7f3ecb62fcfbb953dfc99cdb86e20b9e67059bc9214bb3de9e68b2eaa945ce257e306f2c32f9f3d253a05949da1a5438342af68a56574665b094562509839dc53fbec84445b9277e23b38f39f646e5e1997cecd34eb95aa49b4053203bd782bc5cd98bb8ab1479723371086d2452d73d1ba1524df4afc4177fd651caeeec55a101456199b4c71c1f08cf68cae866171a0539040b0b84a66b59652417cbdd9d0ac66f29c83496f60c648b47de85581be7a30bef111455864a2cb527a28269ed20810f8ef322437edb858b11e195223f55596b09bb1b573293bb797569e8a528c24c13bd4672553b8a860778654c64a60ebf284a5fad8d387c28ee050e9e1ab6c4584c7c292cfe556a04039a8b83d67231f2fa5756d6e177f9b4fbbf1fac6c122" timestamp="1795668978" url="https://sarwaruddin.com/fdroid/repo" version="20002">
+		<description>Free, open-source Android apps by Sarwar Uddin, built in Bangladesh: Weatherglass (weather instrument), Aviary (birds of Bangladesh) and Telegraph (learn Morse code). All GPL-3.0, no trackers, no Play Services.</description>
+	</repo>
+	<application id="com.github.sarwaruddin.aviary">
+		<id>com.github.sarwaruddin.aviary</id>
+		<added>2026-11-26</added>
+		<lastupdated>2026-11-26</lastupdated>
+		<name>Aviary</name>
+		<summary>Field guide to all 828 birds of Bangladesh, with calls and a sightings log</summary>
+		<desc>A field guide covering all 828 bird species recorded in Bangladesh (বাংলাদেশের পাখি).
+Every species has photos, English, Bangla and scientific names, field notes, and
+calls and songs. It is built to work out in the haor with no signal.
+
+* &lt;b&gt;All 828 species&lt;/b&gt;, grouped by family. Search English, বাংলা or Latin names; filter by season, threat status or family. A new Bird of the day every day.
+* &lt;b&gt;Bird pages&lt;/b&gt;: photo plates with credits, status in Bangladesh, IUCN Red List, field notes, the Wikipedia article in English or বাংলা.
+* &lt;b&gt;Calls &amp; songs&lt;/b&gt;: up to three xeno-canto recordings per species, with a sonogram.
+* &lt;b&gt;This month&lt;/b&gt;: which residents and winter or summer visitors to look for.
+* &lt;b&gt;My log&lt;/b&gt;: life list and sightings journal with optional GPS. It stays on your phone.
+* &lt;b&gt;Offline first&lt;/b&gt;: the whole guide and one photo per species ship inside the app; full-size photos and calls are cached once loaded.
+
+Photos come from Wikimedia Commons and recordings from xeno-canto, each with its own credit and licence.</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Science &amp; Education,Reading</categories>
+		<category>Science &amp; Education</category>
+		<web>https://github.com/sarwar-uddin/aviary</web>
+		<source>https://github.com/sarwar-uddin/aviary</source>
+		<tracker>https://github.com/sarwar-uddin/aviary/issues</tracker>
+		<changelog>https://github.com/sarwar-uddin/aviary/releases</changelog>
+		<author>Sarwar Uddin</author>
+		<marketversion></marketversion>
+		<marketvercode>1</marketvercode>
+		<antifeatures>NonFreeAssets</antifeatures>
+		<package>
+			<version>0.1.0</version>
+			<versioncode>1</versioncode>
+			<apkname>Aviary-0.1.0.apk</apkname>
+			<hash type="sha256">d902c30694076e4c7ec64051878ef7f48d357d9198e636c973df197b8457a459</hash>
+			<size>29181926</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>37</targetSdkVersion>
+			<added>2026-11-26</added>
+			<sig>e30bc01e7f117ec02c98a7180ba04306</sig>
+			<permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,INTERNET,com.github.sarwaruddin.aviary.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="com.github.sarwaruddin.telegraph">
+		<id>com.github.sarwaruddin.telegraph</id>
+		<added>2026-11-26</added>
+		<lastupdated>2026-11-26</lastupdated>
+		<name>Telegraph</name>
+		<summary>Learn Morse code, then send it by sound, flashlight or vibration</summary>
+		<desc>Learn and send Morse code in an app styled like a telegraph office at night:
+mahogany, brass, paper ticker tape and an amber signal lamp.
+
+* &lt;b&gt;Learn with the Koch method&lt;/b&gt;, the way radio operators train: full-speed characters with Farnsworth spacing, starting with K and M. Copy at 90% and the next one unlocks. 40 lessons.
+* &lt;b&gt;Signal&lt;/b&gt;: send a message as sound, with your flashlight as a signal lamp, or as vibration. Repeat turns it into a beacon; a full-screen lamp works even without a torch.
+* &lt;b&gt;Straight key&lt;/b&gt;: tap a brass key and watch your sending decoded live. The decoder adapts to your speed.
+* &lt;b&gt;Chart&lt;/b&gt;: every letter, figure, punctuation mark and prosign. Tap to hear it.
+
+Correct PARIS timing everywhere. No internet, no trackers, no Play Services. The only permission is vibration.</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Science &amp; Education,Connectivity</categories>
+		<category>Science &amp; Education</category>
+		<web>https://github.com/sarwar-uddin/telegraph</web>
+		<source>https://github.com/sarwar-uddin/telegraph</source>
+		<tracker>https://github.com/sarwar-uddin/telegraph/issues</tracker>
+		<changelog>https://github.com/sarwar-uddin/telegraph/releases</changelog>
+		<author>Sarwar Uddin</author>
+		<marketversion></marketversion>
+		<marketvercode>1</marketvercode>
+		<package>
+			<version>0.1.0</version>
+			<versioncode>1</versioncode>
+			<apkname>Telegraph-0.1.0.apk</apkname>
+			<hash type="sha256">ce05feba91b9637d731f87938c3e46b27ab3c0c9e60bea7bc5c8e387a516a7d4</hash>
+			<size>1335453</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>37</targetSdkVersion>
+			<added>2026-11-26</added>
+			<sig>9c0178d4b9d5e1a5ab24076865e26688</sig>
+			<permissions>VIBRATE,com.github.sarwaruddin.telegraph.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="com.github.sarwaruddin.weatherglass">
+		<id>com.github.sarwaruddin.weatherglass</id>
+		<added>2026-11-26</added>
+		<lastupdated>2026-11-26</lastupdated>
+		<name>Weatherglass</name>
+		<summary>Read the air: model consensus, heat stress, air quality, 86 years of history</summary>
+		<desc>Weatherglass is a weather instrument for Android. It shows what the forecast
+models say, how much they agree, what is in the air you breathe, and how today
+compares with every year since 1940, on a black glass dial built to be read at
+a glance.
+
+It is made first for Bangladesh and South Asia, where heat, humidity, monsoon
+rain and polluted air matter more than a sun icon. It works anywhere in the world.
+
+* &lt;b&gt;Model consensus&lt;/b&gt;: ECMWF, GFS, ICON, GEM and JMA side by side, with spread and wet/dry agreement.
+* &lt;b&gt;Heat-work planner&lt;/b&gt;: wet-bulb temperature, heat index and the safest hours for hard outdoor work.
+* &lt;b&gt;86 years of context&lt;/b&gt;: today's high against every year since 1940 (ERA5), records, normals and trend.
+* &lt;b&gt;The air, measured honestly&lt;/b&gt;: US AQI plus PM2.5, PM10, NO₂, O₃, SO₂, CO and dust against WHO and Bangladesh limits.
+* &lt;b&gt;Live sky&lt;/b&gt;: real day/night sky and moon phase for the place.
+* Home-screen widgets and shareable reading cards.
+* Tuned for budget phones.
+
+Weather data comes from Open-Meteo. No account, no trackers, no Play Services.</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Science &amp; Education,Connectivity</categories>
+		<category>Science &amp; Education</category>
+		<web>https://github.com/sarwar-uddin/weatherglass</web>
+		<source>https://github.com/sarwar-uddin/weatherglass</source>
+		<tracker>https://github.com/sarwar-uddin/weatherglass/issues</tracker>
+		<changelog>https://github.com/sarwar-uddin/weatherglass/releases</changelog>
+		<author>Sarwar Uddin</author>
+		<marketversion></marketversion>
+		<marketvercode>2</marketvercode>
+		<package>
+			<version>0.2.0</version>
+			<versioncode>2</versioncode>
+			<apkname>Weatherglass-0.2.0.apk</apkname>
+			<hash type="sha256">9ca85e5acb28ee08bde60efb779cb97b6cdeb2bcc2d63ca7ebe04d4d55293453</hash>
+			<size>2641766</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>37</targetSdkVersion>
+			<added>2026-11-26</added>
+			<sig>5442dc87dbb2a99dacbd1ae9c86410d2</sig>
+			<permissions>ACCESS_COARSE_LOCATION,ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,com.github.sarwaruddin.weatherglass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+</fdroid>

@@ -1,0 +1,46 @@
+{
+  "repo": {
+    "icon": {
+      "en-US": {
+        "sha256": "9f9187c3358ee9a99fa24a25dc0a4456833cd9b5c0d5b1450298955290ebe429",
+        "size": 55861
+      }
+    },
+    "timestamp": 1795668978000
+  },
+  "packages": {
+    "com.github.sarwaruddin.aviary": {
+      "metadata": {
+        "icon": {
+          "en-US": {
+            "name": "/com.github.sarwaruddin.aviary/en-US/icon_0uHif7FXhjUFR4riGdTKodW38e95Wf0yWTuYEMabNUo=.png",
+            "sha256": "d2e1e27fb157863505478ae219d4caa1d5b7f1ef7959fd32593b9810c69b354a",
+            "size": 16259
+          }
+        }
+      }
+    },
+    "com.github.sarwaruddin.telegraph": {
+      "metadata": {
+        "icon": {
+          "en-US": {
+            "name": "/com.github.sarwaruddin.telegraph/en-US/icon_91eRRkhMqOL5clqAbhjUv8cImPXTqWy8ArobzuOCHvI=.png",
+            "sha256": "f7579146484ca8e2f9725a806e18d4bfc70898f5d3a96cbc02ba1bcee3821ef2",
+            "size": 9402
+          }
+        }
+      }
+    },
+    "com.github.sarwaruddin.weatherglass": {
+      "metadata": {
+        "icon": {
+          "en-US": {
+            "name": "/com.github.sarwaruddin.weatherglass/en-US/icon_kBcjI2sOBYWU3lcNQsSoTF7Cz3jMZ3W_d5MBhAn0EHU=.png",
+            "sha256": "901723236b0e058594de570d42c4a84c5ec2cf78cc6775bf7793018409f41075",
+            "size": 102633
+          }
+        }
+      }
+    }
+  }
+}

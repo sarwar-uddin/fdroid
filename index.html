@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sarwar's Workshop · F-Droid repository</title>
+<meta name="description" content="Add Sarwar Uddin's F-Droid repository: Weatherglass, Aviary and Telegraph. Free, open-source Android apps, built in Bangladesh.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#0a0a0b; --card:#141113; --line:#2a1f22; --ink:#f1e6d2; --dim:#a89c8c; --red:#e0203f; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(ellipse at 50% -10%, #2a1216 0%, var(--bg) 55%); background-attachment:fixed;
+         color:var(--ink); font:16px/1.6 system-ui, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:56px 22px 80px; }
+  header { display:flex; gap:20px; align-items:center; }
+  header img { width:84px; height:84px; }
+  h1 { font-family:Georgia, "DejaVu Serif", serif; font-size:2.1rem; line-height:1.15; margin:0; }
+  .sub { color:var(--dim); margin:4px 0 0; }
+  h2 { font-family:Georgia, "DejaVu Serif", serif; font-weight:normal; font-size:1.05rem; letter-spacing:.14em; text-transform:uppercase;
+       color:var(--red); margin:48px 0 14px; }
+  .add { display:grid; grid-template-columns:200px 1fr; gap:26px; align-items:center; background:var(--card);
+         border:1px solid var(--line); border-radius:18px; padding:22px; }
+  .add img { width:200px; height:200px; border-radius:10px; }
+  .btn { display:inline-block; background:var(--red); color:#fff; text-decoration:none; font-weight:600; padding:11px 20px; border-radius:999px; }
+  .btn:hover { filter:brightness(1.1); }
+  ol { padding-left:1.2em; margin:0 0 16px; } li { margin:4px 0; }
+  code, .fp { font-family:ui-monospace, "DejaVu Sans Mono", monospace; font-size:.82rem; }
+  .fp { word-break:break-all; color:var(--dim); background:#0f0d0e; border:1px solid var(--line); border-radius:10px; padding:10px 12px; margin-top:6px; }
+  .apps { display:grid; gap:14px; }
+  .app { display:grid; grid-template-columns:64px 1fr; gap:16px; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:16px 18px; }
+  .app img { width:64px; height:64px; border-radius:14px; }
+  .app h3 { margin:0; font-size:1.1rem; } .app h3 span { color:var(--dim); font-weight:normal; font-size:.85rem; margin-left:6px; }
+  .app p { margin:4px 0 6px; color:var(--dim); }
+  .app a { color:var(--ink); font-size:.9rem; margin-right:14px; }
+  .note { color:var(--dim); font-size:.92rem; }
+  a { color:var(--ink); }
+  @media (max-width:600px) { .add { grid-template-columns:1fr; justify-items:start; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <div>
+      <h1>Sarwar's Workshop</h1>
+      <p class="sub">An F-Droid repository of free, open-source Android apps, built in Bangladesh.</p>
+    </div>
+  </header>
+
+  <h2>Add the repository</h2>
+  <div class="add">
+    <img src="qr.svg" alt="QR code for the repository address">
+    <div>
+      <ol>
+        <li>Install <a href="https://f-droid.org/">F-Droid</a> (or Droid-ify, Neo Store).</li>
+        <li>On your phone, tap the button below. Or scan the QR code from F-Droid's <i>Settings → Repositories → +</i>.</li>
+        <li>The apps appear in F-Droid and update on their own.</li>
+      </ol>
+      <a class="btn" href="https://fdroid.link/#https://sarwaruddin.com/fdroid/repo?fingerprint=DD7AF3697FA9B2C0F8B597DBA1B9172F5A7D5353F5385E733A6813480B7B6F32">Add to F-Droid</a>
+    </div>
+  </div>
+  <p class="note">Address: <code>https://sarwaruddin.com/fdroid/repo</code><br>
+  Signing key fingerprint (SHA-256). Check it matches what F-Droid shows:</p>
+  <div class="fp">DD 7A F3 69 7F A9 B2 C0 F8 B5 97 DB A1 B9 17 2F 5A 7D 53 53 F5 38 5E 73 3A 68 13 48 0B 7B 6F 32</div>
+
+  <h2>Apps</h2>
+  <div class="apps">
+    <div class="app">
+      <img src="repo/com.github.sarwaruddin.weatherglass/en-US/icon.png" alt="">
+      <div>
+        <h3>Weatherglass <span>weather</span></h3>
+        <p>Read the air: forecast model consensus, heat stress and safe work hours, air quality against WHO and Bangladesh limits, and today against 86 years of history.</p>
+        <a href="https://github.com/sarwar-uddin/weatherglass">Source</a>
+      </div>
+    </div>
+    <div class="app">
+      <img src="repo/com.github.sarwaruddin.aviary/en-US/icon.png" alt="">
+      <div>
+        <h3>Aviary <span>birds</span></h3>
+        <p>A field guide to all 828 birds of Bangladesh, with photos, বাংলা names, calls and songs, what to look for this month, and a sightings log. Works offline.</p>
+        <a href="https://github.com/sarwar-uddin/aviary">Source</a>
+      </div>
+    </div>
+    <div class="app">
+      <img src="repo/com.github.sarwaruddin.telegraph/en-US/icon.png" alt="">
+      <div>
+        <h3>Telegraph <span>Morse code</span></h3>
+        <p>Learn Morse with the Koch method, then send it by sound, flashlight signal lamp or vibration, or tap it on a brass straight key.</p>
+        <a href="https://github.com/sarwar-uddin/telegraph">Source</a>
+      </div>
+    </div>
+  </div>
+
+  <p class="note" style="margin-top:40px">All apps are GPL-3.0, with no trackers and no Google Play Services. They're built and signed by me, not by F-Droid.org.
+  · <a href="https://sarwaruddin.com/">sarwaruddin.com</a></p>
+</main>
+</body>
+</html>
